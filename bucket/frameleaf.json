@@ -1,5 +1,5 @@
 {
-    "version": "0.1.9",
+    "version": "0.1.11",
     "description": "Desktop app for Frameleaf, a self-hosted photo and video library. Run a library on this PC or connect to your server.",
     "homepage": "https://frameleaf.app/download/",
     "license": "AGPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Frameleaf/frameleaf-desktop/releases/download/v0.1.9/Frameleaf_0.1.9_x64-setup-unsigned.exe#/dl.7z",
-            "hash": "d6a43a294f86129cce6951d5c88222dd368eae6d06ab1a9c39449bcfefe8d654"
+            "url": "https://github.com/Frameleaf/frameleaf-desktop/releases/download/v0.1.11/Frameleaf_0.1.11_x64-setup-unsigned.exe#/dl.7z",
+            "hash": "0b547e789a0f03091a01bd5ea97f489a9a20674585a00ecf57a5477251725a99"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction Ignore",
